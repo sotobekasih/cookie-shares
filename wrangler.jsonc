@@ -1,0 +1,30 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "cookie-shares",
+	"main": "_worker.js",
+	"compatibility_date": "2026-03-15",
+	"workers_dev": false,
+	"preview_urls": false,
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"enabled": true,
+			"invocation_logs": false,
+			"head_sampling_rate": 1,
+			"persist": true
+		},
+		"traces": {
+			"enabled": false,
+			"head_sampling_rate": 1,
+			"persist": true
+		}
+	},
+	"d1_databases": [
+		{
+			"binding": "COOKIE_DB",
+			"database_name": "cookie-share-db",
+			"migrations_dir": "./migrations",
+			"database_id": "747102f4-0ec6-4563-ad66-1b072f3cc48e"
+		}
+	]
+}
